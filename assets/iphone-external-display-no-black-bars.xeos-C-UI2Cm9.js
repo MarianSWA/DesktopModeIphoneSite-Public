@@ -1,7 +1,7 @@
-const e="/assets/youtube-fullscreen-tv-B9v4K5JI.webp",t="/assets/settings-display-BAhj0_gU.webp",n="/assets/desktop-light-CZUnB7tt.webp",o=`
+import{i as e,a as n}from"./desktop-light-6SfCV1px.js";const t="/assets/youtube-fullscreen-tv-B9v4K5JI.webp",i=`
 
   <figure>
-    <img src="`+e+`" alt="A video playing full screen on a TV from an iPhone, filling the whole panel." loading="lazy" decoding="async">
+    <img src="`+t+`" alt="A video playing full screen on a TV from an iPhone, filling the whole panel." loading="lazy" decoding="async">
     <figcaption>The same iPhone and cable, with the picture filling the TV.</figcaption>
   </figure>
 
@@ -30,7 +30,7 @@ const e="/assets/youtube-fullscreen-tv-B9v4K5JI.webp",t="/assets/settings-displa
   </ol>
 
   <figure>
-    <img src="`+t+`" alt="XeOS display settings with resolution and content scale options." loading="lazy" decoding="async">
+    <img src="`+e+`" alt="XeOS display settings with resolution and content scale options." loading="lazy" decoding="async">
     <figcaption>Resolution sets the shape of the picture; content scale sets how big things look.</figcaption>
   </figure>
 
@@ -63,4 +63,4 @@ const e="/assets/youtube-fullscreen-tv-B9v4K5JI.webp",t="/assets/settings-displa
     <p>No. XeOS remembers the resolution for each display, so the next time you connect the same screen it fills it straight away.</p>
   </div>
 
-`,i=[{id:"check-which-kind-of-black-bars-you-have",text:"Check which kind of black bars you have"},{id:"wide-bars-mirroring-keeps-the-phone-s-shape",text:"Wide bars: mirroring keeps the phone's shape"},{id:"the-fix-give-the-display-its-own-desktop",text:"The fix: give the display its own desktop"},{id:"thin-frame-on-a-tv-switch-off-overscan",text:"Thin frame on a TV: switch off overscan"},{id:"full-screen-means-the-whole-screen",text:"Full screen means the whole screen"},{id:"questions-people-ask",text:"Questions people ask"}];export{o as html,i as toc};
+`,a=[{id:"check-which-kind-of-black-bars-you-have",text:"Check which kind of black bars you have"},{id:"wide-bars-mirroring-keeps-the-phone-s-shape",text:"Wide bars: mirroring keeps the phone's shape"},{id:"the-fix-give-the-display-its-own-desktop",text:"The fix: give the display its own desktop"},{id:"thin-frame-on-a-tv-switch-off-overscan",text:"Thin frame on a TV: switch off overscan"},{id:"full-screen-means-the-whole-screen",text:"Full screen means the whole screen"},{id:"questions-people-ask",text:"Questions people ask"}];export{i as html,a as toc};
