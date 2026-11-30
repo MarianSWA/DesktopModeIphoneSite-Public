@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/samsung-dex-alternative-for-iphone.xeos-BV-lSXTm.js","assets/duo-dex-alternative-hero-DTTDygSB.js","assets/spotlight-search-B4Rdewmh.js","assets/samsung-dex-alternative-for-iphone.xeos-BWJhcSSg.js","assets/samsung-dex-alternative-for-iphone.xeos-BtdqFmT7.js","assets/samsung-dex-alternative-for-iphone.xeos-vg0UTcjU.js","assets/samsung-dex-alternative-for-iphone.xeos-CP1b6xlU.js","assets/samsung-dex-alternative-for-iphone.xeos-_cBT752m.js","assets/samsung-dex-alternative-for-iphone.xeos-DZj__26p.js","assets/iphone-external-display-no-black-bars.xeos-C-UI2Cm9.js","assets/desktop-light-6SfCV1px.js","assets/does-iphone-duo-support-desktop-mode.xeos-B4PeUmJN.js","assets/iphone-portable-monitor-full-screen.xeos-D8rD9b_H.js"])))=>i.map(i=>d[i]);
-import{b as l,_ as e,j as o,D as h,d as p,e as u,f as c,g as m,h as g}from"./index-BZscNDy8.js";/**
+import{b as l,_ as e,j as o,D as h,d as p,e as u,f as c,g as m,h as g}from"./index-BwmNdd_V.js";/**
  * @license lucide-react v1.59.0 - ISC
  *
  * This source code is licensed under the ISC license.
