@@ -1,7 +1,7 @@
-const e="/assets/duo-desktop-mode-hero-BWhrhphL.webp",n="/assets/desktop-home-CBq9KNr-.webp",o="/assets/files-sidebar-DYnXerzB.webp",t=`
+import{i as e}from"./files-sidebar-s_21Xsz8.js";const n="/assets/duo-desktop-mode-hero-BWhrhphL.webp",o="/assets/desktop-home-CBq9KNr-.webp",s=`
 
   <figure>
-    <img src="`+e+`" alt="An iPhone Duo next to an external monitor. The monitor shows a spreadsheet and a browser in separate windows, and the Duo's inner screen shows a photo viewer, a calculator and a dock." loading="lazy" decoding="async">
+    <img src="`+n+`" alt="An iPhone Duo next to an external monitor. The monitor shows a spreadsheet and a browser in separate windows, and the Duo's inner screen shows a photo viewer, a calculator and a dock." loading="lazy" decoding="async">
     <figcaption>One workspace on the monitor, another on the Duo, with windows moving between them.</figcaption>
   </figure>
 
@@ -39,7 +39,7 @@ const e="/assets/duo-desktop-mode-hero-BWhrhphL.webp",n="/assets/desktop-home-CB
   <p>With the 2.8 update, the Duo gets something DeX doesn't normally offer a phone. The inner screen doesn't just act as a touchpad: XeOS can treat it as a second display with its own windows. Keep your main work on the monitor and a video, a chat or reference material on the Duo, and drag windows across when you want them bigger or out of the way. Pair a mouse and a single pointer moves across both screens.</p>
 
   <figure>
-    <img src="`+n+`" alt="The XeOS desktop on an external display with a browser window, files on the desktop and a dock along the bottom." loading="lazy" decoding="async">
+    <img src="`+o+`" alt="The XeOS desktop on an external display with a browser window, files on the desktop and a dock along the bottom." loading="lazy" decoding="async">
     <figcaption>A browser with tabs and bookmarks, files on the desktop, and a dock.</figcaption>
   </figure>
 
@@ -56,7 +56,7 @@ const e="/assets/duo-desktop-mode-hero-BWhrhphL.webp",n="/assets/desktop-home-CB
   </ul>
 
   <figure>
-    <img src="`+o+`" alt="The XeOS file manager with iCloud Drive and local folders listed in the sidebar." loading="lazy" decoding="async">
+    <img src="`+e+`" alt="The XeOS file manager with iCloud Drive and local folders listed in the sidebar." loading="lazy" decoding="async">
     <figcaption>iCloud Drive, phone storage and USB drives in one file manager.</figcaption>
   </figure>
 
@@ -93,4 +93,4 @@ const e="/assets/duo-desktop-mode-hero-BWhrhphL.webp",n="/assets/desktop-home-CB
     <p>Yes. Monitors, TVs, projectors and portable displays all work.</p>
   </div>
 
-`,s=[{id:"what-people-mean-by-dex",text:'What people mean by "DeX"'},{id:"how-close-the-duo-gets-on-its-own",text:"How close the Duo gets on its own"},{id:"where-xeos-comes-in",text:"Where XeOS comes in"},{id:"the-honest-difference",text:"The honest difference"},{id:"docking-the-duo-step-by-step",text:"Docking the Duo, step by step"},{id:"before-you-switch",text:"Before you switch"}];export{t as html,s as toc};
+`,a=[{id:"what-people-mean-by-dex",text:'What people mean by "DeX"'},{id:"how-close-the-duo-gets-on-its-own",text:"How close the Duo gets on its own"},{id:"where-xeos-comes-in",text:"Where XeOS comes in"},{id:"the-honest-difference",text:"The honest difference"},{id:"docking-the-duo-step-by-step",text:"Docking the Duo, step by step"},{id:"before-you-switch",text:"Before you switch"}];export{s as html,a as toc};

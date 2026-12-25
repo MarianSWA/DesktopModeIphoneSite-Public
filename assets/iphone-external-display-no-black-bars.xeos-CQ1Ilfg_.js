@@ -1,4 +1,4 @@
-import{i as e,a as n}from"./desktop-light-6SfCV1px.js";const t="/assets/youtube-fullscreen-tv-B9v4K5JI.webp",i=`
+import{i as e}from"./settings-display-gwFaGUnb.js";import{i as n}from"./desktop-light-B5CGb9z7.js";const t="/assets/youtube-fullscreen-tv-B9v4K5JI.webp",a=`
 
   <figure>
     <img src="`+t+`" alt="A video playing full screen on a TV from an iPhone, filling the whole panel." loading="lazy" decoding="async">
@@ -63,4 +63,4 @@ import{i as e,a as n}from"./desktop-light-6SfCV1px.js";const t="/assets/youtube-
     <p>No. XeOS remembers the resolution for each display, so the next time you connect the same screen it fills it straight away.</p>
   </div>
 
-`,a=[{id:"check-which-kind-of-black-bars-you-have",text:"Check which kind of black bars you have"},{id:"wide-bars-mirroring-keeps-the-phone-s-shape",text:"Wide bars: mirroring keeps the phone's shape"},{id:"the-fix-give-the-display-its-own-desktop",text:"The fix: give the display its own desktop"},{id:"thin-frame-on-a-tv-switch-off-overscan",text:"Thin frame on a TV: switch off overscan"},{id:"full-screen-means-the-whole-screen",text:"Full screen means the whole screen"},{id:"questions-people-ask",text:"Questions people ask"}];export{i as html,a as toc};
+`,s=[{id:"check-which-kind-of-black-bars-you-have",text:"Check which kind of black bars you have"},{id:"wide-bars-mirroring-keeps-the-phone-s-shape",text:"Wide bars: mirroring keeps the phone's shape"},{id:"the-fix-give-the-display-its-own-desktop",text:"The fix: give the display its own desktop"},{id:"thin-frame-on-a-tv-switch-off-overscan",text:"Thin frame on a TV: switch off overscan"},{id:"full-screen-means-the-whole-screen",text:"Full screen means the whole screen"},{id:"questions-people-ask",text:"Questions people ask"}];export{a as html,s as toc};

@@ -1,7 +1,7 @@
-const e="/assets/browser-nasa-DbQTkFUA.webp",t="/assets/apps-overview-Bb7oBbgX.webp",o=`
+import{i as e}from"./apps-overview-SMxK9ahF.js";const t="/assets/browser-nasa-DbQTkFUA.webp",n=`
 
   <figure>
-    <img src="`+e+`" alt="A portable monitor connected to an iPhone, showing a full-width web page in a desktop browser." loading="lazy" decoding="async">
+    <img src="`+t+`" alt="A portable monitor connected to an iPhone, showing a full-width web page in a desktop browser." loading="lazy" decoding="async">
     <figcaption>A portable monitor used edge to edge, with a desktop browser.</figcaption>
   </figure>
 
@@ -33,7 +33,7 @@ const e="/assets/browser-nasa-DbQTkFUA.webp",t="/assets/apps-overview-Bb7oBbgX.w
   <p><strong>XeOS</strong> takes over the external display and draws a desktop at the monitor's own resolution, so a 16:9 portable monitor gets a 16:9 desktop, edge to edge. Windows, a dock, a file manager and a desktop browser appear on the monitor, while the iPhone becomes the trackpad. Add a small Bluetooth keyboard and mouse and you have a workstation that fits on a train table.</p>
 
   <figure>
-    <img src="`+t+`" alt="An overview of several open windows on a portable monitor." loading="lazy" decoding="async">
+    <img src="`+e+`" alt="An overview of several open windows on a portable monitor." loading="lazy" decoding="async">
     <figcaption>Several windows open at once on the portable screen.</figcaption>
   </figure>
 
@@ -86,4 +86,4 @@ const e="/assets/browser-nasa-DbQTkFUA.webp",t="/assets/apps-overview-Bb7oBbgX.w
     <p>Yes, including iPads without Stage Manager.</p>
   </div>
 
-`,n=[{id:"which-cable-do-you-need",text:"Which cable do you need?"},{id:"what-you-ll-see-first-and-why",text:"What you'll see first, and why"},{id:"turning-the-monitor-into-a-desktop",text:"Turning the monitor into a desktop"},{id:"keeping-the-phone-charged",text:"Keeping the phone charged"},{id:"buying-a-portable-monitor-for-an-iphone",text:"Buying a portable monitor for an iPhone"},{id:"what-you-can-do-on-it",text:"What you can do on it"},{id:"questions-people-ask",text:"Questions people ask"}];export{o as html,n as toc};
+`,i=[{id:"which-cable-do-you-need",text:"Which cable do you need?"},{id:"what-you-ll-see-first-and-why",text:"What you'll see first, and why"},{id:"turning-the-monitor-into-a-desktop",text:"Turning the monitor into a desktop"},{id:"keeping-the-phone-charged",text:"Keeping the phone charged"},{id:"buying-a-portable-monitor-for-an-iphone",text:"Buying a portable monitor for an iPhone"},{id:"what-you-can-do-on-it",text:"What you can do on it"},{id:"questions-people-ask",text:"Questions people ask"}];export{n as html,i as toc};

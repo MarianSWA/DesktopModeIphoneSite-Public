@@ -1,4 +1,4 @@
-import{i as e}from"./duo-dex-alternative-hero-DTTDygSB.js";const n="/assets/notes-and-calculator-og_NvEO0.webp",t="/assets/window-switcher-CkY0-4z0.webp",a=`
+import{i as e}from"./duo-dex-alternative-hero-DTTDygSB.js";import{i as n}from"./window-switcher-B7CdYlhz.js";const t="/assets/notes-and-calculator-og_NvEO0.webp",i=`
 
   <figure>
     <img src="`+e+`" alt="An iPhone Duo in landscape in front of a monitor. The monitor shows a desktop with a file manager and a browser, and the Duo's inner screen plays a video in its own window above a dock." loading="lazy" decoding="async">
@@ -49,7 +49,7 @@ import{i as e}from"./duo-dex-alternative-hero-DTTDygSB.js";const n="/assets/note
   <p>Picture a hotel desk. The TV holds a spreadsheet and the browser. The unfolded Duo, propped up next to it, holds your notes and a calculator. Need the notes bigger? Drag the window off the Duo and onto the TV. With a Bluetooth mouse, the pointer travels from one screen to the other the way it does between two monitors on a computer.</p>
 
   <figure>
-    <img src="`+n+`" alt="A Notes window and a Calculator window open on the XeOS desktop, with a dock along the bottom." loading="lazy" decoding="async">
+    <img src="`+t+`" alt="A Notes window and a Calculator window open on the XeOS desktop, with a dock along the bottom." loading="lazy" decoding="async">
     <figcaption>Small tools like Notes and Calculator suit the Duo's inner screen.</figcaption>
   </figure>
 
@@ -66,7 +66,7 @@ import{i as e}from"./duo-dex-alternative-hero-DTTDygSB.js";const n="/assets/note
   <p>Moving between windows works like a computer too. Control + Tab cycles through what's open, and the overview lays every window out at once.</p>
 
   <figure>
-    <img src="`+t+`" alt="The XeOS app switcher over the desktop, showing a browser, Notes and Files." loading="lazy" decoding="async">
+    <img src="`+n+`" alt="The XeOS app switcher over the desktop, showing a browser, Notes and Files." loading="lazy" decoding="async">
     <figcaption>Control + Tab switches between open windows.</figcaption>
   </figure>
 
@@ -93,4 +93,4 @@ import{i as e}from"./duo-dex-alternative-hero-DTTDygSB.js";const n="/assets/note
     <p>A USB-C to HDMI cable or adapter, or a USB-C cable into a monitor that accepts video over USB-C. AirPlay works without a cable.</p>
   </div>
 
-`,i=[{id:"the-one-multitasking-feature-the-duo-got",text:"The one multitasking feature the Duo got"},{id:"plug-in-a-monitor-and-nothing-new-happens",text:"Plug in a monitor and nothing new happens"},{id:"split-view-against-a-real-desktop",text:"Split View against a real desktop"},{id:"two-screens-one-desk-the-duo-with-xeos",text:"Two screens, one desk: the Duo with XeOS"},{id:"the-limit-worth-knowing",text:"The limit worth knowing"},{id:"duo-questions-answered",text:"Duo questions, answered"}];export{a as html,i as toc};
+`,s=[{id:"the-one-multitasking-feature-the-duo-got",text:"The one multitasking feature the Duo got"},{id:"plug-in-a-monitor-and-nothing-new-happens",text:"Plug in a monitor and nothing new happens"},{id:"split-view-against-a-real-desktop",text:"Split View against a real desktop"},{id:"two-screens-one-desk-the-duo-with-xeos",text:"Two screens, one desk: the Duo with XeOS"},{id:"the-limit-worth-knowing",text:"The limit worth knowing"},{id:"duo-questions-answered",text:"Duo questions, answered"}];export{i as html,s as toc};

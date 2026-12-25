@@ -1,4 +1,4 @@
-import{a as e,i as n}from"./desktop-light-6SfCV1px.js";const o="/assets/pdf-fullscreen-Ct9Vugle.webp",i=`
+import{i as e}from"./desktop-light-B5CGb9z7.js";import{i as n}from"./settings-display-gwFaGUnb.js";const o="/assets/pdf-fullscreen-Ct9Vugle.webp",s=`
 
   <figure>
     <img src="`+e+`" alt="A portable display showing a full-screen desktop driven by an iPhone." loading="lazy" decoding="async">
@@ -74,4 +74,4 @@ import{a as e,i as n}from"./desktop-light-6SfCV1px.js";const o="/assets/pdf-full
     <p>Driving a display uses real power. With pass-through charging the phone stays topped up; without it, bring a power bank for long sessions.</p>
   </div>
 
-`,s=[{id:"the-kit",text:"The kit"},{id:"from-plugged-in-to-full-screen",text:"From plugged in to full screen"},{id:"three-places-it-earns-its-space-in-the-bag",text:"Three places it earns its space in the bag"},{id:"packing-tips",text:"Packing tips"},{id:"questions-people-ask",text:"Questions people ask"}];export{i as html,s as toc};
+`,a=[{id:"the-kit",text:"The kit"},{id:"from-plugged-in-to-full-screen",text:"From plugged in to full screen"},{id:"three-places-it-earns-its-space-in-the-bag",text:"Three places it earns its space in the bag"},{id:"packing-tips",text:"Packing tips"},{id:"questions-people-ask",text:"Questions people ask"}];export{s as html,a as toc};

@@ -1,7 +1,7 @@
-const e="/assets/desktop-ipados-SGdiwLj7.webp",t="/assets/desktop-working-iie8djOm.webp",n=`
+import{i as e}from"./desktop-working-VOSBiGj-.js";const t="/assets/desktop-ipados-SGdiwLj7.webp",o=`
 
   <figure>
-    <img src="`+e+`" alt="A full desktop with windows and a dock on an external display, driven by an iPhone." loading="lazy" decoding="async">
+    <img src="`+t+`" alt="A full desktop with windows and a dock on an external display, driven by an iPhone." loading="lazy" decoding="async">
     <figcaption>A desktop on an external display, without waiting for Apple.</figcaption>
   </figure>
 
@@ -48,7 +48,7 @@ const e="/assets/desktop-ipados-SGdiwLj7.webp",t="/assets/desktop-working-iie8dj
   <p>Because XeOS draws everything itself, it doesn't depend on Stage Manager or an M-series chip. Every iPhone that can output video gets it, and so does every iPad, including the ones Apple left out.</p>
 
   <figure>
-    <img src="`+t+`" alt="Several windows open on an external display: a document, a browser and a file manager." loading="lazy" decoding="async">
+    <img src="`+e+`" alt="Several windows open on an external display: a document, a browser and a file manager." loading="lazy" decoding="async">
     <figcaption>Several apps on screen at once, the way a desktop should work.</figcaption>
   </figure>
 
@@ -78,4 +78,4 @@ const e="/assets/desktop-ipados-SGdiwLj7.webp",t="/assets/desktop-working-iie8dj
     <p>A USB-C to HDMI cable for USB-C iPhones, the Lightning Digital AV Adapter for Lightning models, or AirPlay.</p>
   </div>
 
-`,o=[{id:"what-was-expected",text:"What was expected"},{id:"what-each-device-does-today",text:"What each device does today"},{id:"why-mirroring-makes-a-poor-desktop",text:"Why mirroring makes a poor desktop"},{id:"getting-desktop-mode-now",text:"Getting desktop mode now"},{id:"what-to-know-first",text:"What to know first"},{id:"will-apple-ship-it-later",text:"Will Apple ship it later?"},{id:"questions-people-ask",text:"Questions people ask"}];export{n as html,o as toc};
+`,i=[{id:"what-was-expected",text:"What was expected"},{id:"what-each-device-does-today",text:"What each device does today"},{id:"why-mirroring-makes-a-poor-desktop",text:"Why mirroring makes a poor desktop"},{id:"getting-desktop-mode-now",text:"Getting desktop mode now"},{id:"what-to-know-first",text:"What to know first"},{id:"will-apple-ship-it-later",text:"Will Apple ship it later?"},{id:"questions-people-ask",text:"Questions people ask"}];export{o as html,i as toc};

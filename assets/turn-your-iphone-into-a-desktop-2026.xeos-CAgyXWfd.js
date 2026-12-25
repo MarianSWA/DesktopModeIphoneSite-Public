@@ -1,4 +1,4 @@
-const e="/assets/desktop-multitasking-DGQxHN0M.webp",t="/assets/docviewer-spreadsheet-CZF90-Mq.webp",n=`
+import{i as e}from"./desktop-multitasking-CV5k-eG8.js";const t="/assets/docviewer-spreadsheet-CZF90-Mq.webp",o=`
 
   <figure>
     <img src="`+e+`" alt="Several windows arranged on an external monitor driven by an iPhone." loading="lazy" decoding="async">
@@ -84,4 +84,4 @@ const e="/assets/desktop-multitasking-DGQxHN0M.webp",t="/assets/docviewer-spread
     <p>Yes, though a cable has less delay and charges the phone at the same time.</p>
   </div>
 
-`,o=[{id:"the-hardware-is-ready",text:"The hardware is ready"},{id:"ios-is-what-holds-it-back",text:"iOS is what holds it back"},{id:"filling-the-gap",text:"Filling the gap"},{id:"the-check-what-works-and-what-doesn-t",text:"The check: what works and what doesn't"},{id:"the-limits-plainly",text:"The limits, plainly"},{id:"what-it-costs",text:"What it costs"},{id:"who-it-suits",text:"Who it suits"},{id:"questions-people-ask",text:"Questions people ask"}];export{n as html,o as toc};
+`,i=[{id:"the-hardware-is-ready",text:"The hardware is ready"},{id:"ios-is-what-holds-it-back",text:"iOS is what holds it back"},{id:"filling-the-gap",text:"Filling the gap"},{id:"the-check-what-works-and-what-doesn-t",text:"The check: what works and what doesn't"},{id:"the-limits-plainly",text:"The limits, plainly"},{id:"what-it-costs",text:"What it costs"},{id:"who-it-suits",text:"Who it suits"},{id:"questions-people-ask",text:"Questions people ask"}];export{o as html,i as toc};
