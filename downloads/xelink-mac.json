@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "build": 5,
+  "version": "1.3",
+  "build": 7,
   "url": "https://desktopmodeiphone.com/downloads/XeLink.dmg",
-  "notes": "Pairing is better protected: after five wrong codes it pauses before a new code is offered. In a browser, keys that extensions use as one-letter shortcuts now reach the shared screen."
+  "notes": "New \"Fit windows to this screen\". A window is resized to the space it gets on the screen that shows it, with no black bars, and goes back to its own size when you stop."
 }
